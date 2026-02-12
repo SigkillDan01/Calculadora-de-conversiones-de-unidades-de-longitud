@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+	<html>
+		<head>
+			<meta charset="windows-1252">
+			<meta name="viewport" content="width=device-width", initial-scale="1">
+			<link rel="stylesheet" href="data/style.css" type="text/css">
+
+				<style type="text/css">
+
+					body { font-family: 'times new roman', times, serif, arial, helvetica, sans-serif; background-color: #ffffff; color: #ffffff; margin: 0px; padding: 0px; font-size: 14px; }
+						.contenedor { margin-left: 50px; margin-top: 40px; width: 800px; }
+						.cabecera4 { font-weight: bold; font-style: normal; border: 3px solid #000000; text-align: center; padding:10px; }
+						.titulo1 { font-size: 22px; color:#000000; }
+						.datos { background-color: #000000; border: 3px solid #FF0000; padding: 20px; }
+						.resultado { background-color: #000000; border: 3px solid #FF0000; padding: 10px; }
+						.mandos { text-align: center; padding: 15px; }
+						.caja { width: 140px; float: right; }
+						.ochenta { width:80px; }
+						.cientoveinte { width:120px; }
+						.divform { padding: 3px 0px; }
+						.divform label { text-align: right; padding-right:5px; float: left;}
+						.divres { padding: 3px 0px; }
+						.divres label { text-align: right; padding-right:5px; float: left; }
+						.limpiar { clear: left; }
+						.min { font-size: 13px; }
+						.ancho { width:520px; }
+						.ancho1 { width:40%; }
+						.anchores { width:520px; }
+						.anchores1 { width:40%; }
+
+				</style>
+
+					<script language="JavaScript" src="calculadora.js" type="text/javascript"></script>
+		</head>
+
+<body onload="borrar();">
+<form name="Longitud" id="formulario" onsubmit="return false;">
+	<div class="contenedor pegar bordebajo" id="contenedor">
+		<div class="cabecera3">
+			<div class="cabecera4">
+				<span class="titulo1"> CALCULADORA DE CONVERSIONES DE UNIDADES DE MEDIDAS</span>
+			</div>
+		</div>
+		<div class="cuerpo pegar" id="cuerpo">
+			<div id="caja" class="caja">
+				<div class="mandos ui-widget ui-widget-content ui-draggable" id="mandos" style="position: relative;">
+					<button onclick="calcular(); return false;" class="boton">
+						<span class="etiqueta">Calcular</span>
+					</button>
+					<br></br>
+					<button onclick="borrar(); return false;" class="boton">
+						<span class="etiqueta">Borrar los datos</span>
+					</button>
+				</div>
+			</div>
+			<div class="datos pegar">
+				<div class="divform ancho">&nbsp;</div>
+				<div class="divform ancho">
+					<label for="cantidad" class="ancho1">
+						<b>Una cantidad de:</b>&nbsp;
+					</label>
+					<input type="text" id="cantidad" name="cantidad" size="10" class="newr ochenta">&nbsp;
+					<select name="uni1" size="1" class="newr" id="uni1">
+						<option value="kms">kilómetros</option>
+						<option value="hms">hectómetros</option>
+						<option value="decams">decámetros</option>
+						<option selected="selected" value="metros">metros</option>
+						<option value="dms">decímetros</option>
+						<option value="cms">centímetros</option>
+						<option value="mms">milímetros</option>
+						<option value="micms">micrómetros (micras)</option>
+						<option value="nanoms">nanómetros</option>
+						<option value="millt">millas terrestres</option>
+						<option value="millm">millas marinas</option>
+						<option value="pies">pies</option>
+						<option value="pulg">pulgadas</option>
+						<option value="yarda">yardas</option>
+					</select>
+				</div>
+				<div class="divform ancho">
+					<label for="uni2" class="ancho1"><b>equivalen en</b>&nbsp;</label>
+					<select name="uni2" size="1" class="newr" id="uni2">
+						<option value="kms">kilómetros</option>
+						<option value="hms">hectómetros</option>
+						<option value="decams">decámetros</option>
+						<option selected="selected" value="metros">metros</option>
+						<option value="dms">decímetros</option>
+						<option value="cms">centímetros</option>
+						<option value="mms">milímetros</option>
+						<option value="micms">micrómetros (micras)</option>
+						<option value="nanoms">nanómetros</option>
+						<option value="millt">millas terrestres</option>
+						<option value="millm">millas marinas</option>
+						<option value="pies">pies</option>
+						<option value="pulg">pulgadas</option>
+						<option value="yarda">yardas</option>
+					</select>
+				</div>
+			</div>
+			<div class="resultado pegar">
+				<div class="divform ancho">&nbsp;</div>
+				<div class="divres anchores">
+					<label for="resultado" class="anchores1"><b>a:</b></label>
+					<input type="text" name="resultado" size="10" class="newr cientoveinte" readonly="readonly"> 
+					<span id="resultado1"></span>
+				</div>
+			</div>
+		</div>
+	</div>
+</form>
+</body>
+</html>
